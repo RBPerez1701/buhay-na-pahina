@@ -6,6 +6,9 @@
 @media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.tools input{flex-basis:100%}.lead{margin:22px 0}.choices{gap:14px}}
 @media(max-width:660px){.choices{grid-template-columns:1fr}.choice .inside{padding:15px 19px}.choice p{margin:0 0 12px;font-size:16px}.art{height:auto;max-height:115px}.choices{gap:15px}.choice .inside{padding-top:10px}.choice strong{font-size:15px}.choice strong{padding-top:9px}.grid{gap:10px}.card{padding:12px}.card .tag{font-size:11px}.card h3{font-size:20px}.card .btm{font-size:12px}.panel{padding:17px}.tools{gap:8px}.tools select{padding:10px;font-size:15px}header{padding:12px 0;gap:6px}header nav{width:100%;justify-content:space-between}h1{font-size:34px}.lead p{font-size:16px}.lead{margin:18px 0}.heroform{margin-top:16px}.heroform button{flex:1}.heroform input{max-width:none}.tools input{width:100%}}
 @media(max-width:370px){.grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.choice,.card{transition:none}}@media print{header,footer,.screen,.tools,.bottom,.back{display:none}.two{display:block}}
+.mast{position:relative;display:block}.mast>img:first-child{display:block;width:100%;aspect-ratio:2.86;object-fit:cover}.logo{position:absolute;bottom:-32px;left:5%;width:80px;border:3px solid #fff3c9;border-radius:50%;box-shadow:0 4px 15px #0004}.edu .choice .inside{padding-top:46px}.edu .choice:first-child{background:linear-gradient(135deg,#204630,#102c21)}.edu .choice:nth-child(2){background:linear-gradient(135deg,#142f56,#071228)}.ld .mast{margin:22px auto 46px}.ld .mast img:first-child{border-radius:18px;aspect-ratio:auto}.ld .mast .logo{left:3%}.card{padding:0;overflow:hidden;border-top:0;box-shadow:0 5px 18px #2919040b}.card>*:not(.cover){margin-inline:14px}.card .tag{margin-top:14px}.card .btm{padding-bottom:16px}.cover{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#102e27}.edu .cover{aspect-ratio:9/16}.panel>.cover{border-radius:12px;margin:0 auto 18px}.edu .panel>.cover{max-width:225px}.cover.print{display:grid;align-content:center;text-align:center;padding:10%;color:#ffdf9c;background:radial-gradient(ellipse at top,#ffffff21,transparent 70%),var(--ink);outline:1px solid #ffde895e;outline-offset:-9px;font:bold clamp(17px,2.1vw,26px)/1.15 Georgia,serif}.print small{font:600 12px system-ui;letter-spacing:.12em;margin-top:12px}.picks{margin-top:36px}.picks .grid{grid-template-columns:repeat(4,minmax(0,1fr))}.edu .grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:960px;margin-inline:auto}.edu .picks .grid{max-width:none}.card h3{font-size:clamp(18px,2vw,24px)}
+@media(max-width:760px){.edu .grid,.picks .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.logo{width:62px;bottom:-23px}.edu .choice .inside{padding-top:32px}.ld .mast{margin-bottom:32px}.card>*:not(.cover){margin-inline:10px}.card h3{font-size:17px}.card .tag{font-size:10px}.card .btm{font-size:12px}.ld .picks .grid{grid-template-columns:1fr}}
+body.viewer header{display:none}.watch{max-width:880px;margin:auto}.watchnav{position:sticky;top:0;display:flex;gap:10px;padding:10px 0;z-index:5;background:inherit}.viewer main{background:inherit}.watchnav a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;min-width:105px;font-weight:750;text-decoration:none;background:var(--main);border-radius:12px;color:white;padding:10px 16px;gap:8px}.watchnav a+a{background:white;color:var(--main);border:2px solid}.watchnav svg{width:20px;height:20px;fill:currentColor}.stage{background:radial-gradient(ellipse at center,#324553,#091722);border-radius:16px;overflow:hidden}.stage .screen{max-width:100%;margin:auto;border-radius:0}.ld .stage .screen{width:min(100%,106vh)}.stage .cover{position:absolute;inset:0;height:100%}.stage button{position:absolute;bottom:7%;border:2px solid white;box-shadow:0 2px 14px #0006}.watch .lead{margin:16px 0}.watch h1{font-size:clamp(26px,3.3vw,39px)}.watch .panel{margin:16px 0}.watch .notice{margin:10px 0}.watch .line{margin:15px 0}.watch .line a{font-weight:700}.watch p{max-width:100%}.stage .print{font-size:clamp(18px,3vw,34px)}@media print{.watchnav,.stage{display:none}}
 </style></head>
 <body class="ld"><header><a href="#home">Buhay na Pahina</a><nav><a href="#home">Simula</a><a href="#all">Lahat</a><a href="#help">Gabay</a></nav></header>
 <main id="app" tabindex="-1"></main><footer><span>Application Project in Learning and Development</span><nav><a href="https://www.facebook.com/buhaynapahina/">Facebook</a> <a href="https://www.youtube.com/@BuhayNaPahina">YouTube</a></nav></footer>
@@ -14,6 +17,7 @@
 const items=[
  {
   "id": "AP7-01",
+  "d": "Tukuyin ang pagkakaiba ng halaga ng ani, gastos sa pagsasaka at kitang naiuuwi.",
   "s": 0,
   "g": "Grade 7",
   "a": "Araling Panlipunan",
@@ -22,6 +26,7 @@ const items=[
  },
  {
   "id": "AP7-02",
+  "d": "Suriin kung sino ang nakapagsasalita at kung kaninong mungkahi ang nakaaapekto sa pasya ng pamahalaan.",
   "s": 0,
   "g": "Grade 7",
   "a": "Araling Panlipunan",
@@ -30,6 +35,7 @@ const items=[
  },
  {
   "id": "AP7-03",
+  "d": "Tingnan ang pagbangon mula sa karanasan ng mga pamilyang may magkakaibang pangangailangan.",
   "s": 0,
   "g": "Grade 7",
   "a": "Araling Panlipunan",
@@ -38,6 +44,7 @@ const items=[
  },
  {
   "id": "ENG7-01",
+  "d": "Compare two explanations of the same topic and identify the details a reader needs to act.",
   "s": 0,
   "g": "Grade 7",
   "a": "English",
@@ -46,6 +53,7 @@ const items=[
  },
  {
   "id": "ENG7-02",
+  "d": "Explore how a writer chooses words and examples for a particular audience.",
   "s": 0,
   "g": "Grade 7",
   "a": "English",
@@ -54,6 +62,7 @@ const items=[
  },
  {
   "id": "MAPEH7-01",
+  "d": "Tuklasin kung paano nakapagsasalaysay ang liwanag, hugis at galaw ng anino.",
   "s": 0,
   "g": "Grade 7",
   "a": "MAPEH",
@@ -62,6 +71,7 @@ const items=[
  },
  {
   "id": "MAPEH7-02",
+  "d": "Ayusin ang unang eksena upang maipakilala ang mga tauhan sa kilos at puwesto.",
   "s": 0,
   "g": "Grade 7",
   "a": "MAPEH",
@@ -70,6 +80,7 @@ const items=[
  },
  {
   "id": "MATH7-01",
+  "d": "Gamitin ang pagbabago sa puntos upang maunawaan ang pagbabawas ng negatibong bilang.",
   "s": 0,
   "g": "Grade 7",
   "a": "Mathematics",
@@ -78,6 +89,7 @@ const items=[
  },
  {
   "id": "SCI7-01",
+  "d": "Sundan ang paglipat ng enerhiya mula sa mainit na sabaw papunta sa hawakan ng sandok.",
   "s": 0,
   "g": "Grade 7",
   "a": "Science",
@@ -86,6 +98,7 @@ const items=[
  },
  {
   "id": "SCI7-02",
+  "d": "Ihambing ang mga paraan ng paggamit ng init sa paglikha ng kuryente.",
   "s": 0,
   "g": "Grade 7",
   "a": "Science",
@@ -94,6 +107,7 @@ const items=[
  },
  {
   "id": "SCI7-03",
+  "d": "Gumamit ng simpleng modelo upang mailarawan ang paggalaw ng mga bato sa magkabilang panig ng fault.",
   "s": 0,
   "g": "Grade 7",
   "a": "Science",
@@ -102,6 +116,7 @@ const items=[
  },
  {
   "id": "SCI7-04",
+  "d": "Suriin kung paano nakaaapekto ang lokasyon, lupa at mga gusali sa pinsala ng lindol.",
   "s": 0,
   "g": "Grade 7",
   "a": "Science",
@@ -110,6 +125,7 @@ const items=[
  },
  {
   "id": "VE7-01",
+  "d": "Ihambing ang pagiging miyembro ng pangkat at ang pagkakaroon ng tunay na bahagi sa pagpapasya.",
   "s": 0,
   "g": "Grade 7",
   "a": "Values Education",
@@ -118,6 +134,7 @@ const items=[
  },
  {
   "id": "VE7-02",
+  "d": "Maghanap ng mga paraan upang mabawasan at masukat ang pag-aaksaya ng tubig at kuryente.",
   "s": 0,
   "g": "Grade 7",
   "a": "Values Education",
@@ -126,6 +143,7 @@ const items=[
  },
  {
   "id": "AP8-01",
+  "d": "Balikan ang Berlin Airlift at ang pagdadala ng mga pangunahing pangangailangan sa West Berlin.",
   "s": 0,
   "g": "Grade 8",
   "a": "Araling Panlipunan",
@@ -134,6 +152,7 @@ const items=[
  },
  {
   "id": "ENG8-01",
+  "d": "Read three accounts of the same game and notice how each writer chooses details.",
   "s": 0,
   "g": "Grade 8",
   "a": "English",
@@ -142,6 +161,7 @@ const items=[
  },
  {
   "id": "MAPEH8-01",
+  "d": "Pagmasdan kung paano nagbabago ang damdamin ng isang eksena sa ritmo at bilis ng galaw.",
   "s": 0,
   "g": "Grade 8",
   "a": "MAPEH",
@@ -150,6 +170,7 @@ const items=[
  },
  {
   "id": "MATH8-01",
+  "d": "Pagsamahin ang bilang at kabuuang presyo ng mga meryenda upang makabuo ng dalawang equation.",
   "s": 0,
   "g": "Grade 8",
   "a": "Mathematics",
@@ -158,6 +179,7 @@ const items=[
  },
  {
   "id": "SCI8-01",
+  "d": "Iugnay ang lokasyon ng Pilipinas sa mga dinaraanan ng bagyo at linawin ang kahulugan ng pagpasok sa PAR.",
   "s": 0,
   "g": "Grade 8",
   "a": "Science",
@@ -166,6 +188,7 @@ const items=[
  },
  {
   "id": "VE8-01",
+  "d": "Sundan ang pasya ni Lea at ang mga paraan ng pakikilahok nang may paggalang sa sariling paninindigan.",
   "s": 0,
   "g": "Grade 8",
   "a": "Values Education",
@@ -174,6 +197,7 @@ const items=[
  },
  {
   "id": "IA-0",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -182,6 +206,7 @@ const items=[
  },
  {
   "id": "IA-1",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -190,6 +215,7 @@ const items=[
  },
  {
   "id": "IA-2",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -198,6 +224,7 @@ const items=[
  },
  {
   "id": "IA-3",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -206,6 +233,7 @@ const items=[
  },
  {
   "id": "IA-4",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -214,6 +242,7 @@ const items=[
  },
  {
   "id": "IA-5",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -222,6 +251,7 @@ const items=[
  },
  {
   "id": "IA-6",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -230,6 +260,7 @@ const items=[
  },
  {
   "id": "IA-7",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -238,6 +269,7 @@ const items=[
  },
  {
   "id": "IA-8",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -246,6 +278,7 @@ const items=[
  },
  {
   "id": "IA-9",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -254,6 +287,7 @@ const items=[
  },
  {
   "id": "IA-10",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -262,6 +296,7 @@ const items=[
  },
  {
   "id": "IA-11",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -270,6 +305,7 @@ const items=[
  },
  {
   "id": "IA-12",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -278,6 +314,7 @@ const items=[
  },
  {
   "id": "IA-13",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -286,6 +323,7 @@ const items=[
  },
  {
   "id": "IA-14",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -294,6 +332,7 @@ const items=[
  },
  {
   "id": "IA-15",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -302,6 +341,7 @@ const items=[
  },
  {
   "id": "IA-16",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -310,6 +350,7 @@ const items=[
  },
  {
   "id": "IA-17",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -318,6 +359,7 @@ const items=[
  },
  {
   "id": "IA-18",
+  "d": "",
   "s": 1,
   "g": "Grade 7",
   "a": "Ibong Adarna",
@@ -326,6 +368,7 @@ const items=[
  },
  {
   "id": "FL-0",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -334,6 +377,7 @@ const items=[
  },
  {
   "id": "FL-1",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -342,6 +386,7 @@ const items=[
  },
  {
   "id": "FL-2",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -350,6 +395,7 @@ const items=[
  },
  {
   "id": "FL-3",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -358,6 +404,7 @@ const items=[
  },
  {
   "id": "FL-4",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -366,6 +413,7 @@ const items=[
  },
  {
   "id": "FL-5",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -374,6 +422,7 @@ const items=[
  },
  {
   "id": "FL-6",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -382,6 +431,7 @@ const items=[
  },
  {
   "id": "FL-7",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -390,6 +440,7 @@ const items=[
  },
  {
   "id": "FL-8",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -398,6 +449,7 @@ const items=[
  },
  {
   "id": "FL-9",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -406,6 +458,7 @@ const items=[
  },
  {
   "id": "FL-10",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -414,6 +467,7 @@ const items=[
  },
  {
   "id": "FL-11",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -422,6 +476,7 @@ const items=[
  },
  {
   "id": "FL-12",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -430,6 +485,7 @@ const items=[
  },
  {
   "id": "FL-13",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -438,6 +494,7 @@ const items=[
  },
  {
   "id": "FL-14",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -446,6 +503,7 @@ const items=[
  },
  {
   "id": "FL-15",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -454,6 +512,7 @@ const items=[
  },
  {
   "id": "FL-16",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -462,6 +521,7 @@ const items=[
  },
  {
   "id": "FL-17",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -470,6 +530,7 @@ const items=[
  },
  {
   "id": "FL-18",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -478,6 +539,7 @@ const items=[
  },
  {
   "id": "FL-19",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -486,6 +548,7 @@ const items=[
  },
  {
   "id": "FL-20",
+  "d": "",
   "s": 1,
   "g": "Grade 8",
   "a": "Florante at Laura",
@@ -494,6 +557,7 @@ const items=[
  },
  {
   "id": "NMT-00A",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -502,6 +566,7 @@ const items=[
  },
  {
   "id": "NMT-00B",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -510,6 +575,7 @@ const items=[
  },
  {
   "id": "NMT-1",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -518,6 +584,7 @@ const items=[
  },
  {
   "id": "NMT-2",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -526,6 +593,7 @@ const items=[
  },
  {
   "id": "NMT-3",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -534,6 +602,7 @@ const items=[
  },
  {
   "id": "NMT-4",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -542,6 +611,7 @@ const items=[
  },
  {
   "id": "NMT-5",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -550,6 +620,7 @@ const items=[
  },
  {
   "id": "NMT-6",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -558,6 +629,7 @@ const items=[
  },
  {
   "id": "NMT-7",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -566,6 +638,7 @@ const items=[
  },
  {
   "id": "NMT-8",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -574,6 +647,7 @@ const items=[
  },
  {
   "id": "NMT-9",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -582,6 +656,7 @@ const items=[
  },
  {
   "id": "NMT-10",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -590,6 +665,7 @@ const items=[
  },
  {
   "id": "NMT-11",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -598,6 +674,7 @@ const items=[
  },
  {
   "id": "NMT-12",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -606,6 +683,7 @@ const items=[
  },
  {
   "id": "NMT-13",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -614,6 +692,7 @@ const items=[
  },
  {
   "id": "NMT-14",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -622,6 +701,7 @@ const items=[
  },
  {
   "id": "NMT-15",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -630,6 +710,7 @@ const items=[
  },
  {
   "id": "NMT-16",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -638,6 +719,7 @@ const items=[
  },
  {
   "id": "NMT-17",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -646,6 +728,7 @@ const items=[
  },
  {
   "id": "NMT-18",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -654,6 +737,7 @@ const items=[
  },
  {
   "id": "NMT-19",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -662,6 +746,7 @@ const items=[
  },
  {
   "id": "NMT-20",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -670,6 +755,7 @@ const items=[
  },
  {
   "id": "NMT-21",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -678,6 +764,7 @@ const items=[
  },
  {
   "id": "NMT-22",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -686,6 +773,7 @@ const items=[
  },
  {
   "id": "NMT-23",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -694,6 +782,7 @@ const items=[
  },
  {
   "id": "NMT-24",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -702,6 +791,7 @@ const items=[
  },
  {
   "id": "NMT-25",
+  "d": "",
   "s": 1,
   "g": "Grade 9",
   "a": "Noli Me Tangere",
@@ -710,6 +800,7 @@ const items=[
  },
  {
   "id": "EF-00A",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -718,6 +809,7 @@ const items=[
  },
  {
   "id": "EF-00B",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -726,6 +818,7 @@ const items=[
  },
  {
   "id": "EF-00C",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -734,6 +827,7 @@ const items=[
  },
  {
   "id": "EF-1A",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -742,6 +836,7 @@ const items=[
  },
  {
   "id": "EF-1B",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -750,6 +845,7 @@ const items=[
  },
  {
   "id": "EF-2",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -758,6 +854,7 @@ const items=[
  },
  {
   "id": "EF-3A",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -766,6 +863,7 @@ const items=[
  },
  {
   "id": "EF-3B",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -774,6 +872,7 @@ const items=[
  },
  {
   "id": "EF-4",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -782,6 +881,7 @@ const items=[
  },
  {
   "id": "EF-5A",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -790,6 +890,7 @@ const items=[
  },
  {
   "id": "EF-5B",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -798,6 +899,7 @@ const items=[
  },
  {
   "id": "EF-6",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -806,6 +908,7 @@ const items=[
  },
  {
   "id": "EF-7",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -814,6 +917,7 @@ const items=[
  },
  {
   "id": "EF-8",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -822,6 +926,7 @@ const items=[
  },
  {
   "id": "EF-9",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -830,6 +935,7 @@ const items=[
  },
  {
   "id": "EF-10",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -838,6 +944,7 @@ const items=[
  },
  {
   "id": "EF-11A",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -846,6 +953,7 @@ const items=[
  },
  {
   "id": "EF-11B",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -854,6 +962,7 @@ const items=[
  },
  {
   "id": "EF-12",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -862,6 +971,7 @@ const items=[
  },
  {
   "id": "EF-13",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -870,6 +980,7 @@ const items=[
  },
  {
   "id": "EF-14",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -878,6 +989,7 @@ const items=[
  },
  {
   "id": "EF-15",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -886,6 +998,7 @@ const items=[
  },
  {
   "id": "EF-16",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -894,6 +1007,7 @@ const items=[
  },
  {
   "id": "EF-17",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -902,6 +1016,7 @@ const items=[
  },
  {
   "id": "EF-18",
+  "d": "",
   "s": 1,
   "g": "Grade 10",
   "a": "El Filibusterismo",
@@ -921,9 +1036,16 @@ function art(i){
  ][i];
  return '<svg class="art" aria-hidden="true" viewBox="0 0 540 192" preserveAspectRatio="xMidYMid slice"><rect width="540" height="192" fill="'+sky+'"/><circle fill="#ffda85" opacity=".68" cx="'+(i===1?435:110)+'" cy="64" r="40"/><path opacity=".42" fill="'+ink+'" d="M0 101Q84 71 176 121T353 117T540 90V192H0Z"/>'+star(63,44,.8)+star(485,34,1)+star(406,83,.7)+star(130,30,.55)+motif+'<path fill="'+ink+'" d="M0 111Q90 159 188 154Q253 180 404 140Q494 120 540 138V192H0Z"/><path fill="none" stroke="#ffe1a0" opacity=".55" d="M0 137Q163 196 365 158T540 152M0 146Q140 208 403 159T540 169"/></svg>'
 }
+const photos=new Set(["AP7-01", "AP7-02", "AP8-01", "ENG7-01", "ENG7-02", "ENG8-01", "MAPEH7-01", "MAPEH8-01", "MATH7-01", "MATH8-01", "SCI7-01", "SCI7-02", "SCI7-03", "SCI8-01", "VE7-01", "VE8-01"]);
+function mast(i){return '<div class="mast"><img alt="" src="banner'+i+'.webp"><img class="logo" alt="" src="portrait'+i+'.webp"></div>'}
+function cover(x){
+ const ink=edu?(x.s?'#101d42':'#194632'):({'Ibong Adarna':'#12514c','Florante at Laura':'#653030','Noli Me Tangere':'#513958','El Filibusterismo':'#21344c'}[x.a]||'#075956');
+ return photos.has(x.id)?'<img class="cover" alt="" src="'+x.id+'.webp">':'<div class="cover print" aria-hidden="true" style="--ink:'+ink+'">✦<br>'+esc(edu?labels[x.s]:x.a)+'<small>'+x.id+'</small></div>'
+}
+function picks(){return '<section class="picks"><h2>Subukang tuklasin</h2><div class="grid">'+(edu?['N06','T03','N17','T11']:['SCI7-01','AP8-01','MATH7-01','VE8-01']).map(id=>{const x=items.find(y=>y.id===id);return '<a class="card" href="#'+id+'">'+cover(x)+'<div class="tag">'+esc(x.g)+' · '+id+'</div><h3>'+esc(x.t)+'</h3></a>'}).join('')+'</div></section>'}
 function start(){
  const desc=edu?['Saan nagmula ang mga kaugalian natin? Tuklasin ang kuwento sa likod ng mga ito.','Every story leaves a question. Explore choices, values and the way we see the world.']:['Pumili ng baitang at asignatura. Magsimula sa isang tanong na malapit sa buhay.','Mula sa Ibong Adarna hanggang El Filibusterismo, sundan ang mga tauhan at ang kanilang mga pasya.'];
- app.innerHTML='<section class="lead"><div class="eyebrow">'+(edu?'Kultura at mga kuwento':esc(term()))+'</div><h1>'+(edu?'Pumili ng serye':'Ano ang pag-aaralan mo?')+'</h1></section><div class="choices">'+labels.map((name,i)=>'<a class="choice" href="#'+base[i]+'" '+(edu&&i?'lang="en"':'')+'>'+art(i+(edu?0:2))+'<div class="inside"><div class="tag">'+(edu?(i?'English':'Filipino'):(i?'Grade 7–10':'Grade 7–8'))+' · '+sections(i).length+' '+(edu?(i?'episodes':'episode'):i?'bahagi':'aralin')+'</div><h2>'+name+'</h2><p>'+desc[i]+'</p><strong>'+(edu&&i?'Browse episodes':i?'Pumili ng akda':'Tingnan ang mga '+(edu?'episode':'aralin'))+' <span>→</span></strong></div></a>').join('')+'</div><form id="search" class="tools heroform"><input name="q" type="search" aria-label="Maghanap sa lahat" placeholder="Maghanap sa lahat ng pamagat at paksa"><button>Maghanap</button></form><p class="muted">Paunang katalogo • Unti-unting idaragdag ang mga video at activity sheet.</p>';
+ app.innerHTML=(edu?'':mast(2))+'<section class="lead"><div class="eyebrow">'+(edu?'Kultura at mga kuwento':esc(term()))+'</div><h1>'+(edu?'Pumili ng serye':'Ano ang pag-aaralan mo?')+'</h1></section><div class="choices">'+labels.map((name,i)=>'<a class="choice" href="#'+base[i]+'" '+(edu&&i?'lang="en"':'')+'>'+(edu?mast(i):art(i+2))+'<div class="inside"><div class="tag">'+(edu?(i?'English':'Filipino'):(i?'Grade 7–10':'Grade 7–8'))+' · '+sections(i).length+' '+(edu?(i?'episodes':'episode'):i?'bahagi':'aralin')+'</div><h2>'+name+'</h2><p>'+desc[i]+'</p><strong>'+(edu&&i?'Browse episodes':i?'Pumili ng akda':'Tingnan ang mga '+(edu?'episode':'aralin'))+' <span>→</span></strong></div></a>').join('')+'</div><form id="search" class="tools heroform"><input name="q" type="search" aria-label="Maghanap sa lahat" placeholder="Maghanap sa lahat ng pamagat at paksa"><button>Maghanap</button></form><p class="muted">Paunang katalogo • Unti-unting idaragdag ang mga video at activity sheet.</p>'+picks();
  document.querySelector('#search').onsubmit=e=>{e.preventDefault();location.hash='all?'+new URLSearchParams(new FormData(e.target))}
 }
 function filterList(tag,params){
@@ -941,7 +1063,7 @@ function filterList(tag,params){
   const list=set.filter(x=>(!group||x.g===group)&&(!sub||x.a===sub)&&[x.id,x.t,x.g,x.a].join(' ').toLowerCase().includes(key));
   const pages=Math.max(1,Math.ceil(list.length/6));pg=Math.max(1,Math.min(pages,parseInt(pg)||1));v.set('p',pg);
   if(location.protocol!=='file:')history.replaceState(null,'','#'+tag+'?'+v);
-  out.innerHTML='<div class="muted" aria-live="polite">'+list.length+(tales?' results':' resulta')+' · '+pg+' / '+pages+'</div><div class="grid">'+list.slice((pg-1)*6,pg*6).map(x=>'<a class="card" href="#'+x.id+'"><div class="tag">'+esc(x.g)+' · '+x.id+'</div><h3>'+esc(x.t)+'</h3><div class="btm">'+esc(x.a)+'<span>→</span></div></a>').join('')+'</div>'+(list.length?'':'<p>'+(tales?'No matches. Try another title.':'Walang tugma. Subukan ang ibang pamagat.')+'</p>')+'<div class="line">'+(pg>1?'<button data-step="-1">← '+(tales?'Previous':'Nakaraan')+'</button>':'<span></span>')+(pg<pages?'<button data-step="1">'+(tales?'Next':'Susunod')+' →</button>':'')+'</div>';
+  out.innerHTML='<div class="muted" aria-live="polite">'+list.length+(tales?' results':' resulta')+' · '+pg+' / '+pages+'</div><div class="grid">'+list.slice((pg-1)*6,pg*6).map(x=>'<a class="card" href="#'+x.id+'">'+cover(x)+'<div class="tag">'+esc(x.g)+' · '+x.id+'</div><h3>'+esc(x.t)+'</h3><div class="btm">'+esc(x.a)+'<span>→</span></div></a>').join('')+'</div>'+(list.length?'':'<p>'+(tales?'No matches. Try another title.':'Walang tugma. Subukan ang ibang pamagat.')+'</p>')+'<div class="line">'+(pg>1?'<button data-step="-1">← '+(tales?'Previous':'Nakaraan')+'</button>':'<span></span>')+(pg<pages?'<button data-step="1">'+(tales?'Next':'Susunod')+' →</button>':'')+'</div>';
   out.querySelectorAll('button').forEach(b=>b.onclick=()=>{draw(pg+Number(b.dataset.step));f.scrollIntoView()});
  }
  f.onsubmit=e=>{e.preventDefault();draw(1)};f.oninput=e=>{if(e.target.name==='g')f.elements.s.innerHTML='<option value="">Lahat</option>'+options(set.filter(x=>!e.target.value||x.g===e.target.value).map(x=>x.a),'');draw(1)};draw(params.get('p'))
@@ -957,17 +1079,28 @@ function episode(x){
  const report=form('review',tr('Magpadala ng puna','Send feedback'))+form('upload',tr('Maglakip ng screenshot','Attach screenshot')),flash=form('flash',tr('Humiling ng kopya','Request a copy'));
  const question=x.q||tr('Aling pasya o pangyayari ang mahalaga sa bahaging ito? Pumili ng isang detalye sa teksto upang ipaliwanag ang sagot.','What choice matters most here? Give one detail to explain your answer.');
  const series=base[x.s]+(edu?'':'?g='+encodeURIComponent(x.g)+'&s='+encodeURIComponent(x.a));
- app.innerHTML='<a class="back" href="#'+series+'">← '+(edu?labels[x.s]:esc(x.a))+'</a><div class="lead"><div class="eyebrow">'+esc(x.g)+' · '+esc(x.a)+' · '+x.id+'</div><h1>'+esc(x.t)+'</h1></div><div class="two"><div>'+(source?'<div class="screen"><button id="play">▶ '+tr('Panoorin dito','Play here')+'</button></div>':'<section class="panel"><div class="eyebrow">'+tr('Bago manood','Before viewing')+'</div><h2>'+tr('Pag-isipan','Think about it')+'</h2><p>'+esc(question)+'</p>'+fold(tr('Gabay sa talakayan','Discussion guide'),practice)+'<div class="notice">'+tr('Video • Ihahanda pa ang link. Maaari mong gamitin ang tanong sa talakayan.','Video coming soon. You can use this question for discussion now.')+'</div></section>')+'<div class="tools">'+url(l.drive,'Google Drive')+flash+'</div>'+fold(tr('Mga paraan ng pag-access','Ways to access'),'<p>'+tr('Portal • Piliin ang Panoorin dito kapag may video.','Portal • Select Play here when the video is available.')+'</p><p>Google Drive • '+(l.drive?'↑':tr('Wala pang link.','Link pending.'))+'</p><p>Flash drive • '+(flash?'↑':tr('Ibigay sa guro ang code ng materyal para magtanong tungkol sa offline na kopya.','Ask your teacher about an offline copy using this code.'))+' '+x.id+'</p>')+'</div><aside class="panel"><h2>'+tr('Mga materyal','Resources')+'</h2>'+(url(l.las,tr('Buksan ang LAS','Open activity sheet'))||'<p class="muted">Learning Activity Sheet · Coming soon</p>')+fold(tr('Subukan ang natutuhan · Opsiyonal','Optional exit check'),'<p>'+tr('Ano ang isang mahalagang ideya? Ipaliwanag ito gamit ang isang halimbawa.','What is one important idea? Explain it with an example.')+'</p><p>'+tr('Gaano kalinaw ang paliwanag? Nakatulong ba ito? Ano pa ang nais mong malinawan?','Was the explanation clear and helpful? What would you like clarified?')+'</p>'+(form('exit',tr('Buksan ang exit slip','Open exit slip'))||'<small>'+tr('Puwedeng sagutin sa papel. Walang ipinapadalang sagot.','You can answer on paper. No response is sent.')+'</small>'))+fold(tr('Puna at pagwawasto','Feedback and corrections'),'<p>'+tr('Bukas sa lahat. Sabihin ang eksaktong bahagi, oras o pahina, ang dahilan ng iyong puna at mungkahing pagwawasto. Huwag isama ang personal na impormasyon.','Anyone can flag a concern. Include the timestamp or page, why it matters and a suggested correction. Remove personal details.')+'</p>'+(report||tr('Ipaabot muna sa guro ang puna kasama ang code na ','Share your feedback with a teacher using code ')+x.id))+'</aside></div><div class="line bottom">'+end(seq[at-1],tr('← Nakaraan','← Previous'))+end(seq[at+1],tr('Susunod →','Next →'))+'</div>';
+ const returnTo=lastList||series;
+ const nav='<nav class="watchnav"><a href="#'+esc(returnTo)+'">← '+tr('Bumalik','Back')+'</a><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 11 12 1l11 10h-3v11h-6v-7h-4v7H4V11Z"/></svg>'+tr('Simula','Home')+'</a></nav>';
+ const pager='<div class="line bottom">'+end(seq[at-1],tr('← Nakaraan','← Previous'))+end(seq[at+1],tr('Susunod →','Next →'))+'</div>';
+ const info=x.d||('Sa bahaging ito ng '+x.a+', iugnay ang pamagat na “'+x.t.replace(/^\d+\. /,'')+'” sa mga detalye ng akda. Maghanap ng sipi na susuporta sa iyong pagbasa.');
+ app.innerHTML=nav+'<article class="watch"><div class="stage"><div class="screen">'+cover(x)+(source?'<button id="play">▶ '+tr('Panoorin dito','Play here')+'</button>':'')+'</div></div>'+(source?'':'<div class="notice">'+tr('Ihahanda pa ang video. Maaari nang gamitin ang mga tanong sa ibaba.','Video coming soon. The discussion questions are ready to use.')+'</div>')+'<div class="lead"><div class="eyebrow">'+esc(x.g)+' · '+esc(x.a)+' · '+x.id+'</div><h1>'+esc(x.t)+'</h1><p>'+esc(info)+'</p></div>'+pager+'<section class="panel"><h2>'+tr('Pag-isipan','Think about it')+'</h2><p>'+esc(question)+'</p>'+fold(tr('Gabay sa talakayan','Discussion guide'),practice)+'</section>' +'<div class="tools">'+url(l.drive,'Google Drive')+flash+'</div>'+fold(tr('Mga paraan ng pag-access','Ways to access'),'<p>'+tr('Portal • Piliin ang Panoorin dito kapag may video.','Portal • Select Play here when the video is available.')+'</p><p>Google Drive • '+(l.drive?'↑':tr('Wala pang link.','Link pending.'))+'</p><p>Flash drive • '+(flash?'↑':tr('Ibigay sa guro ang code ng materyal para magtanong tungkol sa offline na kopya.','Ask your teacher about an offline copy using this code.'))+' '+x.id+'</p>')+'<aside class="panel"><h2>'+tr('Mga materyal','Resources')+'</h2>'+(url(l.las,tr('Buksan ang LAS','Open activity sheet'))||'<p class="muted">Learning Activity Sheet · Coming soon</p>')+fold(tr('Subukan ang natutuhan · Opsiyonal','Optional exit check'),'<p>'+tr('Ano ang isang mahalagang ideya? Ipaliwanag ito gamit ang isang halimbawa.','What is one important idea? Explain it with an example.')+'</p><p>'+tr('Gaano kalinaw ang paliwanag? Nakatulong ba ito? Ano pa ang nais mong malinawan?','Was the explanation clear and helpful? What would you like clarified?')+'</p>'+(form('exit',tr('Buksan ang exit slip','Open exit slip'))||'<small>'+tr('Puwedeng sagutin sa papel. Walang ipinapadalang sagot.','You can answer on paper. No response is sent.')+'</small>'))+fold(tr('Puna at pagwawasto','Feedback and corrections'),'<p>'+tr('Bukas sa lahat. Sabihin ang eksaktong bahagi, oras o pahina, ang dahilan ng iyong puna at mungkahing pagwawasto. Huwag isama ang personal na impormasyon.','Anyone can flag a concern. Include the timestamp or page, why it matters and a suggested correction. Remove personal details.')+'</p>'+(report||tr('Ipaabot muna sa guro ang puna kasama ang code na ','Share your feedback with a teacher using code ')+x.id))+'</aside>'+pager+'</article>';
  if(source)document.getElementById('play').onclick=()=>{document.querySelector('.screen').innerHTML='<iframe allowfullscreen title="Video" src="'+esc(source)+'"></iframe>'}
 }
+let lastList='',scrollYBefore=0;
 function route(){
  const [key,p]=location.hash.slice(1).split('?'),x=items.find(v=>v.id===key),i=base.indexOf(key);
+ document.body.classList.toggle('viewer',!!x);
+ const restore=!x&&lastList===location.hash.slice(1)?scrollYBefore:0;
+ if(!x){lastList='';scrollYBefore=0}
  document.body.classList.toggle('tales',edu&&(i===1||x?.s===1));document.documentElement.lang=document.body.classList.contains('tales')?'en':'fil';
  document.title=(x?x.t+' · ':i!==-1?labels[i]+' · ':'')+brand;
  if(x)episode(x);else if(key==='all'||i>=0)filterList(key,new URLSearchParams(p));else if(key==='help'){
  app.innerHTML='<section class="lead narrow"><div class="eyebrow">Gabay sa paggamit</div><h1>Para sa mag-aaral at guro</h1><p>'+(edu?'Suriin ang mga kaugalian ayon sa konteksto ng komunidad. Ihambing ang mga pananaw sa isang kuwento at gumamit ng ebidensiya sa pagpapaliwanag ng sariling pasya.':'Pumili ng asignatura o akda. Magsimula sa gabay na tanong at itala ang ebidensiyang sumusuporta sa iyong sagot.')+'</p><ol><li>Buksan ang pamagat. Ang link sa address bar ay maaaring ibahagi sa kaklase.</li><li>Kapag may video, piliin ang Panoorin dito. Saka lamang maglo-load ang player ng Facebook o YouTube. Maaaring gumamit ng Google Drive o magtanong sa guro tungkol sa flash drive.</li><li>Piliin ang Subukan ang natutuhan para sa opsiyonal na pagtataya. Walang kailangang pangalan. Sa klase, maaari ring gumamit ng sangkapat na papel at ihulog sa kahon ng puna.</li><li>Para sa pagwawasto, isama ang episode code, bahagi at dahilan ng puna. Takpan ang pangalan, mukha at detalye ng mag-aaral sa anumang screenshot.</li></ol><a class="btn" href="#home">Bumalik sa simula</a></section>'
  }else start();
- window.scrollTo(0,0)
+ window.scrollTo(0,restore)
 }
+window.addEventListener('click',e=>{
+ const a=e.target.closest('a.card');if(a){lastList=location.hash.slice(1)||'home';scrollYBefore=window.scrollY}
+});
 window.addEventListener('hashchange',route);route()
 </script></body></html>
