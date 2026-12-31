@@ -56,7 +56,7 @@ header nav a{padding:5px 0;font-size:15px}
 @media(max-width:560px){.accessRows>div{grid-template-columns:1fr;gap:3px}.las .answerSwitch{width:100%}}
 @media print{.answerSwitch,#answerList,.accessRows{display:none!important}}
 </style></head>
-<body class="ld"><header><a href="#home">Buhay na Pahina</a><nav><a href="#home">Simula</a><a href="#panitikan">Mga episode</a><a href="#iba">Iba pang Aralin</a><a href="#help">Gabay</a></nav></header>
+<body class="ld"><header><a href="#home">Buhay na Pahina</a><nav><a href="#home">Simula</a><a href="#panitikan">Mga episode</a><a href="#iba">Iba Pang Mga Aralin</a><a href="#help">Gabay</a></nav></header>
 <main id="app" tabindex="-1"></main><footer><span>Application Project in Learning and Development</span></footer>
 <script src="aralin-v23.js"></script><script src="settings.js"></script>
 <script>
@@ -85,11 +85,11 @@ function libraryHome(){
  app.innerHTML='<section class="welcome"><small>Filipino &nbsp; / &nbsp; Baitang 7–10</small><h1>Apat na Obra Maestra</h1><form id="search"><input type="search" name="q" aria-label="Hanapin ang akda o episode" placeholder="Hanapin ang akda o episode"><button>Hanapin</button></form></section><div class="books">'+books.map((title,i)=>{
  const list=sections(1).filter(x=>x.a===title);
  const url='#panitikan?s='+encodeURIComponent(title);
- return '<div class="volume"><a href="'+url+'">'+artCover(list.find(x=>akda[x.id].cover)||list[0],i<2)+'<div><small>Baitang '+(7+i)+' · '+list.length+' episode</small><h2>'+esc(title)+'</h2><strong>Mga episode &nbsp;→</strong></div></a></div>'
+ return '<div class="volume"><a href="'+url+'">'+'<img class="cover" alt="" src="'+['adarna','florante','noli','fili'][i]+'.webp">'+'<div><small>Baitang '+(7+i)+' · '+list.length+' episode</small><h2>'+esc(title)+'</h2><strong>Mga episode &nbsp;→</strong></div></a></div>'
  }).join('')+'</div>'+grades();
  document.querySelector('#search').onsubmit=e=>{e.preventDefault();location.hash='panitikan?'+new URLSearchParams(new FormData(e.target))}
 }
-function grades(){return '<section id="iba"><h2>Iba pang Aralin</h2><p>Mga aralin ayon sa baitang at asignatura</p><div class="grades">'+[7,8,9,10].map(n=>'<div><b>Baitang '+n+'</b><small>Paparating</small></div>').join('')+'</div></section>'}
+function grades(){return '<section id="iba"><h2>Iba Pang Mga Aralin</h2><p>Mga aralin ayon sa baitang at asignatura</p><div class="grades">'+[7,8,9,10].map(n=>'<div><b>Baitang '+n+'</b><small>Paparating</small></div>').join('')+'</div></section>'}
 function reading(x){
  const a=akda[x.id];
  if(!a.las)return '<p class="pending">Paparating ang video, aralin at pagsasanay.</p>';
