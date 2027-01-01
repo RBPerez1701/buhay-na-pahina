@@ -93,17 +93,26 @@ body:has(.expanded){overflow:hidden}
 @media(max-width:600px){.books{grid-template-columns:1fr 1fr;gap:10px}.volume h2{font-size:19px}.volume a>div:not(.cover){padding:10px}.volume small{font-size:10px;letter-spacing:0}.volume strong{font-size:13px}}
 </style>
 <style>
-.filipinoFeature{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#103e40;border:4px solid #103e40;border-radius:20px;overflow:hidden;text-decoration:none;box-shadow:0 8px 24px #082e301f}
-.filipinoFeature:hover{outline:3px solid #ccac67}
-.filipinoMain{background:linear-gradient(0deg,#042b2dfc,transparent 72%),url(areas.webp) 100% 0/304% 407%;display:flex;flex-direction:column;justify-content:end;padding:clamp(10px,3vw,40px)}
-.filipinoMain h1{font:700 clamp(26px,5.7vw,76px)/1 Georgia,serif;color:#fffbea;margin:0 0 8px}
-.filipinoMain span{font:700 clamp(11px,1.6vw,20px)/1.25 system-ui;color:#ffe3a3}
-.obrasGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
-.obrasGrid img{width:100%;height:100%;aspect-ratio:1.55;object-fit:cover;display:block}
-@media(max-width:600px){.obrasGrid img{aspect-ratio:1.08}.filipinoMain{background-size:cover,385% 402%;background-position:center,95% 0}.filipinoFeature,.obrasGrid{gap:2px}}
+.filipinoFeature{--space:clamp(7px,1vw,14px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space);background:#fff;padding:var(--space);border-radius:19px;text-decoration:none;box-shadow:0 4px 20px #103e4014}
+.filipinoFeature:hover,.filipinoFeature:focus-visible{outline:3px solid #cbab69}
+.filipinoMain,.obrasGrid img,.learnTile{border:2px solid #144341;outline:1px solid #d0a950;outline-offset:-3px;border-radius:10px;overflow:hidden}
+.filipinoMain{aspect-ratio:3/2;min-width:0;position:relative;display:flex;justify-content:end;flex-direction:column;background:#103e40;color:#fff9e8;padding:clamp(15px,2vw,30px)}
+.filipinoMain img,.filipinoMain:after{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.filipinoMain:after{content:"";background:linear-gradient(15deg,#032e30fa,transparent 67%)}
+.filipinoMain h1,.filipinoMain span{position:relative;z-index:1;text-shadow:0 1px 6px #042625}
+.filipinoMain h1{font:700 clamp(32px,5vw,68px)/1 Georgia,serif;color:inherit;margin:0 0 7px}
+.filipinoMain span{font:700 clamp(13px,1.35vw,19px)/1.25 system-ui;color:#fff1bd}
+.obrasGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space);align-content:center}
+.obrasGrid img{width:100%;height:auto;object-fit:contain;display:block;background:white}
+#iba{padding:0;border:0}
+#iba .learningGrid{display:flex;justify-content:center;flex-wrap:wrap;gap:16px}
+#iba .learnTile{width:calc((100% - 48px)/4)}
+.artwork{transform:none;aspect-ratio:4/3}
+@media(max-width:760px){.filipinoFeature{grid-template-columns:1fr}.filipinoMain{aspect-ratio:3/2}#iba .learningGrid{gap:12px}#iba .learnTile{width:calc(50% - 6px)}.obrasGrid img{border-radius:6px}}
 </style>
+
 </head>
-<body class="ld"><header><a href="#home">Buhay na Pahina</a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Iba Pang Asignatura</a><a href="#help">Gabay</a></nav></header>
+<body class="ld"><header><a href="#home">Buhay na Pahina</a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
 <main id="app" tabindex="-1"></main><footer><span>Application Project in Learning and Development<small style="display:block;font:400 11px/1.6 system-ui,sans-serif;margin-top:3px">© Renante B. Perez</small></span></footer>
 <script src="aralin-v24.js"></script><script src="settings.js"></script>
 <script>
@@ -128,7 +137,7 @@ function artCover(x,home=false){
  return '<div class="cover painting" aria-hidden="true" style="background-image:linear-gradient(0deg,#061d21ee,transparent 78%),url(tanaw'+scene.slice(0,-1)+'.webp);background-size:cover,'+(key==='z'?'cover':'204% 204%')+';background-position:center,'+pos+'">'+(home?'':'<div><small>'+esc(x.a)+' · '+esc(x.t.split('.')[0])+'</small>'+esc(x.t.replace(/^[^.]+\. /,''))+'</div>')+'</div>'
 }
 function libraryHome(){
-app.innerHTML='<a class="filipinoFeature" href="#filipino" aria-label="Filipino · Tingnan ang Apat na Obra Maestra"><div class="filipinoMain"><h1>Filipino</h1><span>Apat na Obra Maestra →</span></div><div class="obrasGrid">'+['adarna','florante','noli','fili'].map((file,i)=>'<img alt="'+['Ibong Adarna','Florante at Laura','Noli Me Tangere','El Filibusterismo'][i]+'" src="'+file+'.webp">').join('')+'</div></a>'+grades()
+app.innerHTML='<a class="filipinoFeature" href="#filipino" aria-label="Filipino · Tingnan ang Apat na Obra Maestra"><div class="filipinoMain"><img src="filipino-cover.webp" alt=""><h1>Filipino</h1><span>Apat na Obra Maestra →</span></div><div class="obrasGrid">'+['adarna','florante','noli','fili'].map((file,i)=>'<img alt="'+['Ibong Adarna','Florante at Laura','Noli Me Tangere','El Filibusterismo'][i]+'" src="'+file+'.webp">').join('')+'</div></a>'+grades()
 }
 function filipinoHome(){
  const books=[...new Set(sections(1).map(x=>x.a))];
@@ -147,7 +156,7 @@ function resourceFor(x){
 function tile(i,label,href,info=''){
  return '<a class="learnTile" href="'+href+'"><span class="artwork" style="background-position:'+((i%3)*50)+'% '+(Math.floor(i/3)*100/3)+'%"></span><strong>'+esc(label)+'</strong>'+(info?'<small>'+info+'</small>':'')+'</a>'
 }
-function grades(){return '<section id="iba"><h2>Iba Pang Asignatura</h2><p>Pumili ng asignatura.</p><div class="learningGrid">'+catalog.subjectsD.map(([name],i)=>i===2?"":tile(i,name,'#subject-'+i)).join('')+'</div></section>'}
+function grades(){return '<section id="iba"><div class="learningGrid">'+[1,5,4,0,6,3,7].map(i=>tile(i,i===6?'TLE':catalog.subjectsD[i][0],'#subject-'+i)).join('')+'</div></section>'}
 function learning(m){
  const s=+m[1],g=+m[2],a=catalog.subjectsD[s][0],path='#subject-'+s,title=a+(g?' · Grade '+g:'');
  let body='<div class="learningGrid">'+[7,8,9,10].map(n=>tile(8,'Grade '+n,path+'-'+n)).join('')+'</div>';
