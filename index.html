@@ -118,11 +118,21 @@ body:has(.expanded){overflow:hidden}
 .filipinoFeature .filipinoMain h1{margin:0;padding:13px 8px 15px;text-align:center;background:#103e40;color:#fff9e9;font:700 clamp(16px,1.6vw,22px)/1.22 Georgia,serif;letter-spacing:normal;text-shadow:none}
 body:has(.filipinoFeature) header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(7px,1vw,14px);padding:16px 0 0;align-items:stretch}
 body:has(.filipinoFeature) header nav a:not([href="#help"]){display:none}
-body:has(.filipinoFeature) header>a:first-child{min-height:clamp(64px,8vw,96px);padding:10px clamp(10px,3vw,38px);font-size:clamp(20px,4vw,44px);color:#fff9e9;background:linear-gradient(95deg,#082e30 6%,#103e40f2 39%,#103e4030 85%),url(tanaw57.webp) right 42%/65% auto no-repeat,#103e40;border-radius:14px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none}
+
+body:has(.filipinoFeature) header>a:first-child{display:flex;align-items:center;justify-content:flex-start;gap:0;padding:5px 5px 5px clamp(14px,2vw,28px);font-size:clamp(22px,3.2vw,39px);white-space:nowrap;color:#fff9e9;background:linear-gradient(110deg,#082b30,#10504a 65%,#082b30);border-radius:15px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none;overflow:hidden}
+body:has(.filipinoFeature) header>a:first-child:before{margin-right:.35em}
+body:has(.filipinoFeature) header>a:first-child:after{content:"";display:block;flex:1;aspect-ratio:2172/302;background:url(apat-na-akda.webp) center/100% 100% no-repeat;mask-image:linear-gradient(90deg,transparent,#000 9%);border-radius:0 10px 10px 0;margin-left:.3em}
+
 body:has(.filipinoFeature) header>a:first-child:before{color:#ffdc8c;font-size:.75em}
 body:has(.filipinoFeature) header nav a[href="#help"]{display:grid;place-items:center;height:100%;padding:0 clamp(14px,2.4vw,32px);font:700 clamp(15px,2vw,22px) Georgia,serif;background:#103e40;color:#fff9e9;border-radius:14px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none}
 body:has(.filipinoFeature) header a:hover{filter:brightness(1.15)}
-@media(max-width:540px){body:has(.filipinoFeature) header>a:first-child{gap:5px;text-shadow:0 1px 4px #082e30;background-size:cover,cover}body:has(.filipinoFeature) header>a:first-child:before{display:none}}
+
+@media(max-width:740px){
+body:has(.filipinoFeature) header>a:first-child{flex-direction:column;justify-content:center;padding:5px;white-space:normal;font-size:clamp(19px,5vw,28px);line-height:1.6}
+body:has(.filipinoFeature) header>a:first-child:before{display:none}
+body:has(.filipinoFeature) header>a:first-child:after{width:100%;flex:none;margin:0;mask-image:none;border-radius:0 0 10px 10px}
+body:has(.filipinoFeature) header nav a[href="#help"]{padding:0 11px}
+}
 </style>
 </head>
 <body class="ld"><header><a href="#home">Buhay na Pahina</a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
