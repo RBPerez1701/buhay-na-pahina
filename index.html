@@ -121,7 +121,15 @@ body:has(.filipinoFeature) header nav a:not([href="#help"]){display:none}
 
 body:has(.filipinoFeature) header>a:first-child{display:flex;align-items:center;justify-content:flex-start;gap:0;padding:5px 5px 5px clamp(14px,2vw,28px);font-size:clamp(22px,3.2vw,39px);white-space:nowrap;color:#fff9e9;background:linear-gradient(110deg,#082b30,#10504a 65%,#082b30);border-radius:15px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none;overflow:hidden}
 body:has(.filipinoFeature) header>a:first-child:before{margin-right:.35em}
-body:has(.filipinoFeature) header>a:first-child:after{content:"";display:block;flex:1;aspect-ratio:2172/302;background:url(apat-na-akda.webp) center/100% 100% no-repeat;mask-image:linear-gradient(90deg,transparent,#000 9%);border-radius:0 10px 10px 0;margin-left:.3em}
+
+.sining{display:none}
+body:has(.filipinoFeature) .sining{display:block;position:relative;overflow:hidden;flex:1 1 0%;aspect-ratio:5.78;mask-image:linear-gradient(90deg,transparent,#000 3%);border-radius:0 10px 10px 0;margin-left:.3em}
+.sining i{display:block;position:absolute;top:0;bottom:0;background-repeat:no-repeat}
+.sining i:nth-child(1){left:0;width:24.5%;background-image:url(adarna.webp);background-size:202% auto;background-position:74.5% top;mask-image:linear-gradient(90deg,transparent 17%,#000 20%),linear-gradient(180deg,#000 33%,transparent 37%)}
+.sining i:nth-child(2){left:21.8%;width:44.5%;background-image:url(florante.webp);background-size:100% auto;mask-image:linear-gradient(90deg,transparent,#000 6%)}
+.sining i:nth-child(3){left:63.5%;width:21.2%;background-image:url(noli.webp);background-size:202% auto;background-position:right top;mask-image:linear-gradient(90deg,transparent,#000 13%)}
+.sining i:nth-child(4){right:0;width:18%;background-image:url(fili.webp);background-size:263% auto;background-position:right top;mask-image:linear-gradient(90deg,transparent,#000 15%)}
+
 
 body:has(.filipinoFeature) header>a:first-child:before{color:#ffdc8c;font-size:.75em}
 body:has(.filipinoFeature) header nav a[href="#help"]{display:grid;place-items:center;height:100%;padding:0 clamp(14px,2.4vw,32px);font:700 clamp(15px,2vw,22px) Georgia,serif;background:#103e40;color:#fff9e9;border-radius:14px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none}
@@ -130,12 +138,12 @@ body:has(.filipinoFeature) header a:hover{filter:brightness(1.15)}
 @media(max-width:740px){
 body:has(.filipinoFeature) header>a:first-child{flex-direction:column;justify-content:center;padding:5px;white-space:normal;font-size:clamp(19px,5vw,28px);line-height:1.6}
 body:has(.filipinoFeature) header>a:first-child:before{display:none}
-body:has(.filipinoFeature) header>a:first-child:after{width:100%;flex:none;margin:0;mask-image:none;border-radius:0 0 10px 10px}
+body:has(.filipinoFeature) header .sining{width:100%;flex:none;margin:0;mask-image:none;border-radius:0 0 10px 10px}
 body:has(.filipinoFeature) header nav a[href="#help"]{padding:0 11px}
 }
 </style>
 </head>
-<body class="ld"><header><a href="#home">Buhay na Pahina</a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
+<body class="ld"><header><a href="#home">Buhay na Pahina<span class="sining" aria-hidden="true"><i></i><i></i><i></i><i></i></span></a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
 <main id="app" tabindex="-1"></main><footer><span>Application Project in Learning and Development<small style="display:block;font:400 11px/1.6 system-ui,sans-serif;margin-top:3px">© Renante B. Perez</small></span></footer>
 <script src="aralin-v24.js"></script><script src="settings.js"></script>
 <script>
