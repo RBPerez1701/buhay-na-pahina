@@ -8,7 +8,7 @@
 @media(max-width:370px){.grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.choice,.card{transition:none}}@media print{header,footer,.screen,.tools,.bottom,.back{display:none}.two{display:block}}
 .mast{position:relative;display:block}.mast>img:first-child{display:block;width:100%;aspect-ratio:2.86;object-fit:cover}.logo{position:absolute;bottom:-32px;left:5%;width:80px;border:3px solid #fff3c9;border-radius:50%;box-shadow:0 4px 15px #0004}.edu .choice .inside{padding-top:46px}.edu .choice:first-child{background:linear-gradient(135deg,#204630,#102c21)}.edu .choice:nth-child(2){background:linear-gradient(135deg,#142f56,#071228)}.ld .mast{margin:22px auto 46px}.ld .mast img:first-child{border-radius:18px;aspect-ratio:auto}.ld .mast .logo{left:3%}.card{padding:0;overflow:hidden;border-top:0;box-shadow:0 5px 18px #2919040b}.card>*:not(.cover){margin-inline:14px}.card .tag{margin-top:14px}.card .btm{padding-bottom:16px}.cover{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#102e27}.edu .cover{aspect-ratio:9/16}.panel>.cover{border-radius:12px;margin:0 auto 18px}.edu .panel>.cover{max-width:225px}.cover.print{display:grid;align-content:center;text-align:center;padding:10%;color:#ffdf9c;background:radial-gradient(ellipse at top,#ffffff21,transparent 70%),var(--ink);outline:1px solid #ffde895e;outline-offset:-9px;font:bold clamp(17px,2.1vw,26px)/1.15 Georgia,serif}.print small{font:600 12px system-ui;letter-spacing:.12em;margin-top:12px}.picks{margin-top:36px}.picks .grid{grid-template-columns:repeat(4,minmax(0,1fr))}.edu .grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:960px;margin-inline:auto}.edu .picks .grid{max-width:none}.card h3{font-size:clamp(18px,2vw,24px)}
 @media(max-width:760px){.edu .grid,.picks .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.logo{width:62px;bottom:-23px}.edu .choice .inside{padding-top:32px}.ld .mast{margin-bottom:32px}.card>*:not(.cover){margin-inline:10px}.card h3{font-size:17px}.card .tag{font-size:10px}.card .btm{font-size:12px}.ld .picks .grid{grid-template-columns:1fr}}
-body.viewer header{display:none}.watch{max-width:880px;margin:auto}.watchnav{position:sticky;top:0;display:flex;gap:10px;padding:10px 0;z-index:5;background:inherit}.viewer main{background:inherit}.watchnav a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;min-width:105px;font-weight:750;text-decoration:none;background:var(--main);border-radius:12px;color:white;padding:10px 16px;gap:8px}.watchnav a+a{background:white;color:var(--main);border:2px solid}.watchnav svg{width:20px;height:20px;fill:currentColor}.stage{background:radial-gradient(ellipse at center,#324553,#091722);border-radius:16px;overflow:hidden}.stage .screen{max-width:100%;margin:auto;border-radius:0}.ld .stage .screen{width:min(100%,106vh)}.stage .cover{position:absolute;inset:0;height:100%}.stage button{position:absolute;bottom:7%;border:2px solid white;box-shadow:0 2px 14px #0006}.watch .lead{margin:16px 0}.watch h1{font-size:clamp(26px,3.3vw,39px)}.watch .panel{margin:16px 0}.watch .notice{margin:10px 0}.watch .line{margin:15px 0}.watch .line a{font-weight:700}.watch p{max-width:100%}.stage .print{font-size:clamp(18px,3vw,34px)}@media print{.watchnav,.stage{display:none}}
+.watch{max-width:880px;margin:auto}.watchnav{position:sticky;top:0;display:flex;gap:10px;padding:10px 0;z-index:5;background:inherit}.viewer main{background:inherit}.watchnav a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;min-width:105px;font-weight:750;text-decoration:none;background:var(--main);border-radius:12px;color:white;padding:10px 16px;gap:8px}.watchnav a+a{background:white;color:var(--main);border:2px solid}.watchnav svg{width:20px;height:20px;fill:currentColor}.stage{background:radial-gradient(ellipse at center,#324553,#091722);border-radius:16px;overflow:hidden}.stage .screen{max-width:100%;margin:auto;border-radius:0}.ld .stage .screen{width:min(100%,106vh)}.stage .cover{position:absolute;inset:0;height:100%}.stage button{position:absolute;bottom:7%;border:2px solid white;box-shadow:0 2px 14px #0006}.watch .lead{margin:16px 0}.watch h1{font-size:clamp(26px,3.3vw,39px)}.watch .panel{margin:16px 0}.watch .notice{margin:10px 0}.watch .line{margin:15px 0}.watch .line a{font-weight:700}.watch p{max-width:100%}.stage .print{font-size:clamp(18px,3vw,34px)}@media print{.watchnav,.stage{display:none}}
 .watch .stage{background:radial-gradient(ellipse at 20% -10%,#ffffff20,transparent 60%),var(--deep);border:1px solid #a27d3a80;box-shadow:0 6px 18px #172c2715,inset 0 0 0 4px var(--deep),inset 0 0 0 5px #dfb66c94;padding:9px;border-radius:21px;margin:3px auto 18px}.watch .stage .screen{border-radius:12px;box-shadow:0 0 0 1px #e4c99042;background:#101914}.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:20px auto}
 .book{display:grid;grid-template-columns:40% 1fr;color:var(--deep);background:white;overflow:hidden;border:1px solid #d2ded8;border-radius:19px;text-decoration:none;box-shadow:0 6px 17px #112c2510}
 .book:hover{box-shadow:0 6px 20px #112c2530}
@@ -116,38 +116,49 @@ body:has(.expanded){overflow:hidden}
 .filipinoMain:after{display:none}
 .filipinoFeature .filipinoMain img{display:block;position:static;width:100%;height:auto;object-fit:contain}
 .filipinoFeature .filipinoMain h1{margin:0;padding:13px 8px 15px;text-align:center;background:#103e40;color:#fff9e9;font:700 clamp(16px,1.6vw,22px)/1.22 Georgia,serif;letter-spacing:normal;text-shadow:none}
-body:has(.filipinoFeature) header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(7px,1vw,14px);padding:16px 0 0;align-items:stretch}
+body.ld header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(7px,1vw,14px);padding:16px 0 0;align-items:stretch}
 body:has(.filipinoFeature) header nav a:not([href="#help"]){display:none}
 
-body:has(.filipinoFeature) header>a:first-child{display:flex;align-items:center;justify-content:flex-start;gap:0;padding:5px 5px 5px clamp(14px,2vw,28px);font-size:clamp(22px,3.2vw,39px);white-space:nowrap;color:#fff9e9;background:linear-gradient(110deg,#082b30,#10504a 65%,#082b30);border-radius:15px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none;overflow:hidden}
-body:has(.filipinoFeature) header>a:first-child:before{margin-right:.35em}
+body.ld header>a:first-child{display:flex;align-items:center;justify-content:flex-start;gap:0;padding:5px;min-width:0;font-size:clamp(22px,3.2vw,39px);white-space:nowrap;color:#fff9e9;background:linear-gradient(110deg,#082b30,#10504a 65%,#082b30);border-radius:15px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none;overflow:hidden}
+body.ld header>a:first-child:before{margin-right:.35em}
 
 .sining{display:none}
 #iba a[href="#subject-3"] .artwork{background:url(mapeh-health.webp) center/100% 100% no-repeat!important}
 #iba a[href="#subject-6"] .artwork{background:url(tle-workshop.webp) center/100% 100% no-repeat!important}
 #iba a[href="#subject-7"] .artwork{background:url(values-kindness.webp) center/100% 100% no-repeat!important}
-body:has(.filipinoFeature) .sining{display:block;position:relative;overflow:hidden;flex:1 1 0%;aspect-ratio:5.33;mask-image:linear-gradient(90deg,transparent,#0006 1.5%,#000 3.8%);border-radius:0 10px 10px 0;margin-left:.3em}
+body.ld .sining{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:7.13;border-radius:10px}
 .sining i{display:block;position:absolute;top:0;bottom:0;background-repeat:no-repeat}
-body:has(.filipinoFeature) header{padding-bottom:clamp(14px,1.5vw,20px)}
-.sining i:nth-child(1){left:0;width:22.515%;background-image:url(adarna.webp);background-size:auto 100%;background-position:right center;mask-image:linear-gradient(90deg,transparent 20%,#000 27%),radial-gradient(ellipse 27% 18% at 32% 8%,#000 50%,transparent 100%),linear-gradient(0deg,#000,transparent 30%)}
-.sining i:nth-child(2){left:19.887%;width:48.03%;background-image:url(florante.webp);background-size:100% auto;background-position:center top;mask-image:linear-gradient(90deg,transparent,#000 5.4%)}
-.sining i:nth-child(3){left:65.291%;width:23.077%;background-image:url(noli.webp);background-size:200% auto;background-position:right top;mask-image:linear-gradient(90deg,transparent,#000 11%)}
-.sining i:nth-child(4){right:0;width:14.26%;background-image:url(fili.webp);background-size:255% auto;background-position:right top;mask-image:linear-gradient(90deg,transparent 2%,#000 18%)}
+body.ld header{padding-bottom:clamp(14px,1.5vw,20px)}
+.sining i:nth-child(1){left:0;width:42.076%;background:url(adarna-panorama.webp) center/cover no-repeat}
+.sining .bannerTitle{position:absolute;left:1%;width:65%;height:100%;top:0;filter:drop-shadow(0 2px 2px #021322)}
+body.ld header>a:first-child:before{display:none}
+body.ld:not(:has(.filipinoFeature)):not(.viewer) header{grid-template-columns:minmax(0,1fr)}
+body.ld:not(:has(.filipinoFeature)):not(.viewer) header nav{justify-content:center;gap:clamp(8px,3vw,28px)}
+body.ld:not(:has(.filipinoFeature)):not(.viewer) header nav a[href="#help"]{height:auto;padding:9px 14px;font-size:15px}
+body.ld.viewer header nav a:not([href="#help"]){display:none}
+@media print{body.ld header{display:none!important}}
+.sining i:nth-child(2){left:40.112%;width:35.905%;background-image:url(florante.webp);background-size:100% auto;background-position:center top;mask-image:linear-gradient(90deg,transparent,#000 5.4%)}
+.sining i:nth-child(3){left:74.053%;width:17.251%;background-image:url(noli.webp);background-size:200% auto;background-position:right top;mask-image:linear-gradient(90deg,transparent,#000 11%)}
+.sining i:nth-child(4){right:0;width:10.66%;background-image:url(fili.webp);background-size:255% auto;background-position:right top;mask-image:linear-gradient(90deg,transparent 2%,#000 18%)}
 
 
-body:has(.filipinoFeature) header>a:first-child:before{color:#ffdc8c;font-size:.75em}
-body:has(.filipinoFeature) header nav a[href="#help"]{display:grid;place-items:center;height:100%;padding:0 clamp(14px,2.4vw,32px);font:700 clamp(15px,2vw,22px) Georgia,serif;background:#103e40;color:#fff9e9;border-radius:14px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none}
-body:has(.filipinoFeature) header a:hover{filter:brightness(1.15)}
+body.ld header>a:first-child:before{color:#ffdc8c;font-size:.75em}
+body.ld header nav a[href="#help"]{display:grid;place-items:center;height:100%;padding:0 clamp(14px,2.4vw,32px);font:700 clamp(15px,2vw,22px) Georgia,serif;background:#103e40;color:#fff9e9;border-radius:14px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none}
+body.ld header a:hover{filter:brightness(1.15)}
 
 @media(max-width:740px){
-body:has(.filipinoFeature) header>a:first-child{flex-direction:column;justify-content:center;padding:5px;white-space:normal;font-size:clamp(19px,5vw,28px);line-height:1.6}
-body:has(.filipinoFeature) header>a:first-child:before{display:none}
-body:has(.filipinoFeature) header .sining{width:100%;flex:none;margin:0;mask-image:none;border-radius:0 0 10px 10px}
-body:has(.filipinoFeature) header nav a[href="#help"]{padding:0 11px}
+body.ld header>a:first-child{flex-direction:column;justify-content:center;padding:5px;white-space:normal;font-size:clamp(19px,5vw,28px);line-height:1.6}
+body.ld header>a:first-child:before{display:none}
+body.ld header .sining{width:100%;flex:none;aspect-ratio:12.81/7.27}
+.sining i:nth-child(1){width:100%;bottom:41.26%}
+.sining i:nth-child(2){top:58.73%;left:0;width:59.96%;mask-image:none}
+.sining i:nth-child(3){top:58.73%;left:56.67%;width:28.81%}
+.sining i:nth-child(4){top:58.73%;width:17.8%}
+body.ld header nav a[href="#help"]{padding:0 11px}
 }
 </style>
 </head>
-<body class="ld"><header><a href="#home">Buhay na Pahina<span class="sining" aria-hidden="true"><i></i><i></i><i></i><i></i></span></a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
+<body class="ld"><header><a href="#home" aria-label="Buhay na Pahina"><span class="sining" aria-hidden="true"><i><svg class="bannerTitle" viewBox="0 0 340 64"><text x="170" y="46" text-anchor="middle" textLength="316" lengthAdjust="spacingAndGlyphs" fill="#fff9e9" stroke="#04162a" stroke-width="5" stroke-linejoin="round" paint-order="stroke fill" style="font:bold 42px Georgia,serif;letter-spacing:normal">Buhay na Pahina</text></svg></i><i></i><i></i><i></i></span></a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
 <main id="app" tabindex="-1"></main><footer><span>Application Project in Learning and Development<small style="display:block;font:400 11px/1.6 system-ui,sans-serif;margin-top:3px">© Renante B. Perez</small></span></footer>
 <script src="aralin-v24.js"></script><script src="settings.js"></script>
 <script>
