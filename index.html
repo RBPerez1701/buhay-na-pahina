@@ -130,16 +130,19 @@ body.ld .sining{display:block;position:relative;overflow:hidden;width:100%;aspec
 .sining i{display:block;position:absolute;top:0;bottom:0;background-repeat:no-repeat}
 body.ld header{padding-bottom:clamp(14px,1.5vw,20px)}
 .sining i:nth-child(1){left:0;width:42.076%;background:url(adarna-panorama.webp) center/cover no-repeat}
-.sining .bannerTitle{position:absolute;left:1%;width:65%;height:100%;top:0;filter:drop-shadow(0 2px 2px #021322)}
+.sining .bannerTitle{position:absolute;left:0;width:69%;height:100%;top:0;filter:drop-shadow(0 2px 2px #021322)}
 body.ld header>a:first-child:before{display:none}
 body.ld:not(:has(.filipinoFeature)):not(.viewer) header{grid-template-columns:minmax(0,1fr)}
 body.ld:not(:has(.filipinoFeature)):not(.viewer) header nav{justify-content:center;gap:clamp(8px,3vw,28px)}
 body.ld:not(:has(.filipinoFeature)):not(.viewer) header nav a[href="#help"]{height:auto;padding:9px 14px;font-size:15px}
 body.ld.viewer header nav a:not([href="#help"]){display:none}
 @media print{body.ld header{display:none!important}}
-.sining i:nth-child(2){left:40.112%;width:35.905%;background-image:url(florante.webp);background-size:100% auto;background-position:center top;mask-image:linear-gradient(90deg,transparent,#000 5.4%)}
-.sining i:nth-child(3){left:74.053%;width:17.251%;background-image:url(noli.webp);background-size:200% auto;background-position:right top;mask-image:linear-gradient(90deg,transparent,#000 11%)}
-.sining i:nth-child(4){right:0;width:10.66%;background-image:url(fili.webp);background-size:255% auto;background-position:right top;mask-image:linear-gradient(90deg,transparent 2%,#000 18%)}
+.sining i:nth-child(n+2){width:21.33333%;mask-image:linear-gradient(90deg,transparent,#000 9.375%)}
+.sining i:nth-child(2){left:40%;background:url(florante.webp) 23% top/auto 144% no-repeat}
+.sining i:nth-child(2):after{content:"";position:absolute;inset:0;background:url(florante.webp) 80% top/auto 144% no-repeat;mask-image:linear-gradient(90deg,transparent 46%,black 57%)}
+.sining i:nth-child(3){left:59.33333%;background:url(noli.webp) right top/206% auto no-repeat}
+.sining i:nth-child(4){right:0;background:linear-gradient(90deg,#102d31 0%,#122d2e 28%,transparent 45%),url(fili.webp) right top/auto 157% no-repeat}
+
 
 
 body.ld header>a:first-child:before{color:#ffdc8c;font-size:.75em}
@@ -149,16 +152,29 @@ body.ld header a:hover{filter:brightness(1.15)}
 @media(max-width:740px){
 body.ld header>a:first-child{flex-direction:column;justify-content:center;padding:5px;white-space:normal;font-size:clamp(19px,5vw,28px);line-height:1.6}
 body.ld header>a:first-child:before{display:none}
-body.ld header .sining{width:100%;flex:none;aspect-ratio:12.81/7.27}
-.sining i:nth-child(1){width:100%;bottom:41.26%}
-.sining i:nth-child(2){top:58.73%;left:0;width:59.96%;mask-image:none}
-.sining i:nth-child(3){top:58.73%;left:56.67%;width:28.81%}
-.sining i:nth-child(4){top:58.73%;width:17.8%}
+body.ld header .sining{width:100%;flex:none;aspect-ratio:3/1.703}
+.sining i:nth-child(1){width:100%;bottom:41.28%}
+.sining i:nth-child(n+2){top:58.71%;width:35.55%}
+.sining i:nth-child(2){left:0;mask-image:none}
+.sining i:nth-child(3){left:32.225%}
+.sining i:nth-child(4){right:0}
 body.ld header nav a[href="#help"]{padding:0 11px}
 }
 </style>
-</head>
-<body class="ld"><header><a href="#home" aria-label="Buhay na Pahina"><span class="sining" aria-hidden="true"><i><svg class="bannerTitle" viewBox="0 0 340 64"><text x="170" y="46" text-anchor="middle" textLength="316" lengthAdjust="spacingAndGlyphs" fill="#fff9e9" stroke="#04162a" stroke-width="5" stroke-linejoin="round" paint-order="stroke fill" style="font:bold 42px Georgia,serif;letter-spacing:normal">Buhay na Pahina</text></svg></i><i></i><i></i><i></i></span></a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
+<style>
+.teacherBox{max-width:880px;margin:32px auto 12px;background:#fffef9;border:1px solid #c4d6cc;border-radius:16px;overflow:hidden}
+.teacherBox summary{padding:18px 22px;background:#103e40;color:#fff9e9;list-style:none}
+.teacherBox summary::-webkit-details-marker{display:none}
+.teacherBox summary strong{display:block;font:bold 22px Georgia,serif;color:#ffdf97}
+.teacherBox summary strong:after{content:"+";float:right}
+.teacherBox[open] summary strong:after{content:"−"}
+.teacherBox summary span{display:block;margin-top:8px;font:400 15px/1.55 system-ui}
+.teacherBox[open] summary{background:#103e40}
+.teacherBox section{padding:20px;font-size:16px}
+.teacherBox p{max-width:none}
+@media print{.teacherBox{display:none}}
+</style></head>
+<body class="ld"><header><a href="#home" aria-label="Buhay na Pahina"><span class="sining" aria-hidden="true"><i><svg class="bannerTitle" viewBox="0 0 340 64"><text x="170" y="46" text-anchor="middle" textLength="324" lengthAdjust="spacingAndGlyphs" fill="#fff9e9" stroke="#04162a" stroke-width="5" stroke-linejoin="round" paint-order="stroke fill" style="font:bold 47px Georgia,serif;letter-spacing:normal">Buhay na Pahina</text></svg></i><i></i><i></i><i></i></span></a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
 <main id="app" tabindex="-1"></main><footer><span>Application Project in Learning and Development<small style="display:block;font:400 11px/1.6 system-ui,sans-serif;margin-top:3px">© Renante B. Perez</small></span></footer>
 <script src="aralin-v24.js"></script><script src="settings.js"></script>
 <script>
@@ -298,6 +314,13 @@ function episode(x){
 
 }
 let lastList='',scrollYBefore=0;
+function teacherBox(){
+ app.insertAdjacentHTML('beforeend',`<details class="teacherBox"><summary><strong>Pagsusuri ng Kagamitan · Para sa mga Guro</strong><span><b>Paalala</b> — Sa patuloy na pagpapahusay ng mga kagamitan, hinihiling na ang mga guro ay magpadala ng kanilang rekomendasyon sa pagsasaayos o pagpapabuti ng mga kagamitan.</span></summary>
+ <section><p><b>Para lamang sa mga gurong may @deped.gov.ph account.</b> Hindi pa bukas ang pagsusumite ng mga tugon.</p>
+ <p>Ihanda ang iyong buong pangalan, posisyon o pagtatalaga, pangalan ng paaralan, asignatura at pamagat ng aralin. Tukuyin ang pahina, tanong o oras sa video na nais mong ipaayos. Ipaliwanag ang mungkahing pagbabago at ilakip ang ebidensiya, gaya ng screenshot o sipi mula sa sanggunian.</p>
+ <p><b>Paunawa sa Pagkapribado</b></p><p>Boluntaryo ang pagsusuri. Gagamitin ng tagapangasiwa ng Buhay na Pahina ang iyong pangalan, opisyal na email, posisyon, paaralan, rekomendasyon at kalakip upang suriin ang mungkahi, linawin ang mga detalye at iwasto ang kagamitan. Ang tagapangasiwa lamang ang may access sa mga tugon at file sa Google Forms at Google Drive. Itatago ang mga ito habang sinusuri at inaayos ang kagamitan, saka buburahin kapag hindi na kailangan, alinsunod sa mga patakaran sa pag-iingat ng rekord.</p>
+ <p>Alisin sa teksto at kalakip ang pangalan, mukha, marka, LRN at iba pang pagkakakilanlan ng mga mag-aaral. Para sa mga tanong o kahilingang makita, maitama o mabura ang iyong datos, makipag-ugnayan kay Renante B. Perez, tagapangasiwa ng proyekto, sa Inaon Integrated School.</p></section></details>`)
+}
 function route(){
  const [key,p]=location.hash.slice(1).split('?'),x=items.find(v=>v.id===key),i=base.indexOf(key);
  document.body.classList.toggle('viewer',!!x);
@@ -305,11 +328,12 @@ function route(){
  if(!x){lastList='';scrollYBefore=0}
  document.body.classList.toggle('tales',edu&&(i===1||x?.s===1));document.documentElement.lang=document.body.classList.contains('tales')?'en':'fil';
  document.title=(x?x.t+' · ':i!==-1?labels[i]+' · ':'')+brand;
- if(key==='filipino'){filipinoHome();window.scrollTo(0,0);return}const sub=key.match(/^subject-([0-7])(?:-(7|8|9|10))?$/);if(sub){learning(sub);return}
+ if(key==='filipino'){filipinoHome();teacherBox();window.scrollTo(0,0);return}const sub=key.match(/^subject-([0-7])(?:-(7|8|9|10))?$/);if(sub){learning(sub);teacherBox();return}
  if(key==='iba'||key==='aralin'){libraryHome();document.getElementById('iba').scrollIntoView();return}
  if(x)episode(x);else if(key==='all'||i>=0)filterList(key,new URLSearchParams(p));else if(key==='help'){
  app.innerHTML='<section class="lead narrow"><div class="eyebrow">Gabay sa Paggamit</div><h1>Para sa mga Mag-aaral at Guro</h1><p>'+(edu?'Suriin ang mga kaugalian ayon sa konteksto ng komunidad. Ihambing ang mga pananaw sa isang kuwento at gumamit ng ebidensiya sa pagpapaliwanag ng sariling pasya.':'Pumili ng akda at episode. Magsimula sa gabay na tanong at itala ang ebidensiyang sumusuporta sa iyong sagot.')+'</p><ol><li>Buksan ang pamagat. Ang link sa address bar ay maaaring ibahagi sa kaklase.</li><li>Kung may video, pindutin ang ▶ sa mismong video. Maaaring may sariling mga link ang player. Maaaring gumamit ng Google Drive o magtanong sa guro tungkol sa flash drive.</li><li>Sa Subukin Natin, isulat ang sagot sa bawat bilang sa kuwaderno. Pindutin ang “Ipakita ang mga sagot” para makapagsuri. Walang kailangang pangalan. Sa klase, maaari ring gumamit ng sangkapat na papel at ihulog sa kahon ng puna.</li><li>Para sa pagwawasto, isama ang episode code, bahagi at dahilan ng puna. Takpan ang pangalan, mukha at detalye ng mag-aaral sa anumang screenshot.</li></ol><a class="btn" href="#home">Bumalik sa Simula</a></section>'
  }else start();
+ if(x||key==="all"||i>=0)teacherBox();
  window.scrollTo(0,restore)
 }
 window.addEventListener('click',e=>{
