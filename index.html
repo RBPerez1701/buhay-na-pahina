@@ -111,6 +111,19 @@ body:has(.expanded){overflow:hidden}
 @media(max-width:760px){.filipinoFeature{grid-template-columns:1fr}.filipinoMain{aspect-ratio:3/2}#iba .learningGrid{gap:12px}#iba .learnTile{width:calc(50% - 6px)}.obrasGrid img{border-radius:6px}}
 </style>
 
+<style>
+.filipinoFeature .filipinoMain{padding:0;aspect-ratio:auto;display:block;align-self:center;background:#103e40}
+.filipinoMain:after{display:none}
+.filipinoFeature .filipinoMain img{display:block;position:static;width:100%;height:auto;object-fit:contain}
+.filipinoFeature .filipinoMain h1{margin:0;padding:13px 8px 15px;text-align:center;background:#103e40;color:#fff9e9;font:700 clamp(16px,1.6vw,22px)/1.22 Georgia,serif;letter-spacing:normal;text-shadow:none}
+body:has(.filipinoFeature) header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(7px,1vw,14px);padding:16px 0 0;align-items:stretch}
+body:has(.filipinoFeature) header nav a:not([href="#help"]){display:none}
+body:has(.filipinoFeature) header>a:first-child{min-height:clamp(64px,8vw,96px);padding:10px clamp(10px,3vw,38px);font-size:clamp(20px,4vw,44px);color:#fff9e9;background:linear-gradient(95deg,#082e30 6%,#103e40f2 39%,#103e4030 85%),url(tanaw57.webp) right 42%/65% auto no-repeat,#103e40;border-radius:14px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none}
+body:has(.filipinoFeature) header>a:first-child:before{color:#ffdc8c;font-size:.75em}
+body:has(.filipinoFeature) header nav a[href="#help"]{display:grid;place-items:center;height:100%;padding:0 clamp(14px,2.4vw,32px);font:700 clamp(15px,2vw,22px) Georgia,serif;background:#103e40;color:#fff9e9;border-radius:14px;box-shadow:inset 0 0 0 4px #103e40,inset 0 0 0 5px #d6b46b;text-decoration:none}
+body:has(.filipinoFeature) header a:hover{filter:brightness(1.15)}
+@media(max-width:540px){body:has(.filipinoFeature) header>a:first-child{gap:5px;text-shadow:0 1px 4px #082e30;background-size:cover,cover}body:has(.filipinoFeature) header>a:first-child:before{display:none}}
+</style>
 </head>
 <body class="ld"><header><a href="#home">Buhay na Pahina</a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
 <main id="app" tabindex="-1"></main><footer><span>Application Project in Learning and Development<small style="display:block;font:400 11px/1.6 system-ui,sans-serif;margin-top:3px">© Renante B. Perez</small></span></footer>
@@ -137,7 +150,7 @@ function artCover(x,home=false){
  return '<div class="cover painting" aria-hidden="true" style="background-image:linear-gradient(0deg,#061d21ee,transparent 78%),url(tanaw'+scene.slice(0,-1)+'.webp);background-size:cover,'+(key==='z'?'cover':'204% 204%')+';background-position:center,'+pos+'">'+(home?'':'<div><small>'+esc(x.a)+' · '+esc(x.t.split('.')[0])+'</small>'+esc(x.t.replace(/^[^.]+\. /,''))+'</div>')+'</div>'
 }
 function libraryHome(){
-app.innerHTML='<a class="filipinoFeature" href="#filipino" aria-label="Filipino · Tingnan ang Apat na Obra Maestra"><div class="filipinoMain"><img src="filipino-cover.webp" alt=""><h1>Filipino</h1><span>Apat na Obra Maestra →</span></div><div class="obrasGrid">'+['adarna','florante','noli','fili'].map((file,i)=>'<img alt="'+['Ibong Adarna','Florante at Laura','Noli Me Tangere','El Filibusterismo'][i]+'" src="'+file+'.webp">').join('')+'</div></a>'+grades()
+app.innerHTML='<a class="filipinoFeature" href="#filipino" aria-label="Filipino · Tingnan ang Apat na Obra Maestra"><div class="filipinoMain"><img src="filipino-cover.webp" alt=""><h1>Filipino</h1></div><div class="obrasGrid">'+['adarna','florante','noli','fili'].map((file,i)=>'<img alt="'+['Ibong Adarna','Florante at Laura','Noli Me Tangere','El Filibusterismo'][i]+'" src="'+file+'.webp">').join('')+'</div></a>'+grades()
 }
 function filipinoHome(){
  const books=[...new Set(sections(1).map(x=>x.a))];
