@@ -218,10 +218,6 @@ function tile(i,label,href,info=''){
  return '<a class="learnTile" href="'+href+'"><span class="artwork" style="background-position:'+((i%3)*50)+'% '+(Math.floor(i/3)*100/3)+'%"></span><strong>'+esc(label)+'</strong>'+(info?'<small>'+info+'</small>':'')+'</a>'
 }
 function grades(){return '<section id="iba"><div class="learningGrid">'+[1,5,4,0,6,3,7].map(i=>tile(i,i===6?'TLE':catalog.subjectsD[i][0],'#subject-'+i)).join('')+'</div></section>'}
-function access7(s,all=false){
- const term=n=>driveLink(catalog.termD[7][s][n]);
- return '<div><b>Google Drive</b><span>'+url(term(3),'Mga Materyal ng Term 3')+'<br>Piliin ang PDF na katugma ng bilang at pamagat ng aralin. Para sa video at cover, hanapin ang folder na may parehong bilang.'+(all?'<br>Paparating ang mga materyal para sa '+url(term(1),'Term 1')+' at '+url(term(2),'Term 2')+'.':'')+'</span></div>'
-}
 function learning(m){
  const s=+m[1],g=+m[2],a=catalog.subjectsD[s][0],path='#subject-'+s,title=a+(g?' · Grade '+g:'');
  let body='<div class="learningGrid">'+[7,8,9,10].map(n=>tile(8,'Grade '+n,path+'-'+n)).join('')+'</div>';
@@ -231,7 +227,7 @@ function learning(m){
  if(s===2){const [book,id]=catalog.worksD[[2,1,3,0][g-7]];body+='<h2>'+esc(book)+'</h2><a class="learningRow" href="#panitikan?s='+encodeURIComponent(book)+'">Mga Episode →</a><a class="learningRow" href="'+driveLink(id)+'">Folder ng Akda ↗</a>'}
  if(list.length)body+='<h2>Mga Aralin sa Term 3</h2>'+list.map(x=>'<a class="learningRow" href="#'+x.id+'">'+esc(x.t)+' →</a>').join('')
  if(g===7&&(s===0||s===5)){
- body='<h2>Mga Aralin sa Term 3</h2><div class="grid cards7">'+list.map(x=>'<div class="card"><a class="openlesson" href="#'+x.id+'">'+cover(x)+'<h3>'+esc(x.t)+'</h3><div class="btm">Buksan ang Aralin →</div></a></div>').join('')+'</div><section class="accessRows"><h2>Mga Paraan ng Pag-access</h2><div><b>Portal</b><span>Pumili ng aralin. Sa ibaba nito, pindutin ang “Buksan ang LAS (PDF)” para makita o ma-download ang sagutang papel.</span></div>'+access7(s,true)+'<div><b>Flash Drive</b><span>Sabihin sa guro ang bilang at pamagat ng araling nais mong makopya.</span></div></section>'
+ body='<h2>Mga Aralin sa Term 3</h2><div class="grid cards7">'+list.map(x=>'<div class="card"><a class="openlesson" href="#'+x.id+'">'+cover(x)+'<h3>'+esc(x.t)+'</h3><div class="btm">Buksan ang Aralin →</div></a></div>').join('')+'</div><section class="accessRows"><h2>Mga Paraan ng Pag-access</h2><div><b>Portal</b><span>Pumili ng aralin sa itaas para mabasa ang talakayan at masagutan ang mga pagsasanay.</span></div><div><b>Google Drive</b><span>Sa ibaba ng napiling aralin, pindutin ang “Buksan ang LAS (PDF)” para makita ang sagutang papel.</span></div><div><b>Flash Drive</b><span>Sabihin sa guro ang bilang at pamagat ng araling nais mong makopya.</span></div></section>'
  }
 
  }
@@ -292,8 +288,8 @@ function episode(x){
  const w=app.querySelector('.watch'),lead=w.querySelector('.lead'),r=w.querySelector('.accessRows');
  w.prepend(lead);lead.insertAdjacentHTML('beforeend','<p><b>Tampok na Video</b><br>'+esc(x.vidTitle)+'</p>');
  w.querySelector(':scope > .learningRow')?.remove();
- r.children[1].outerHTML='<div><b>LAS</b><span><a class="btn" target="_blank" rel="noopener" href="'+x.pdf+'">Buksan ang LAS (PDF) ↗</a><br>Gamitin ang Download o Print sa Google Drive para magkaroon ng sariling kopya.</span></div>';
- r.children[2].outerHTML=access7(x.a==='Science'?5:0);
+ r.children[1].outerHTML='<div><b>Portal</b><span>Basahin at unawaing mabuti ang aralin sa itaas. Sagutan ang mga pagsasanay.</span></div>';
+ r.children[2].outerHTML='<div><b>Google Drive</b><span><a class="btn" target="_blank" rel="noopener noreferrer" href="'+esc(x.pdf)+'">Buksan ang LAS (PDF) ↗</a><br>Maaari mong i-download o i-print ang LAS.</span></div>';
  }
  if((gradeSevenLAS[x.id]||akda[x.id])){
  
