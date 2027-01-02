@@ -198,7 +198,7 @@ function artCover(x,home=false){
  return '<div class="cover painting" aria-hidden="true" style="background-image:linear-gradient(0deg,#061d21ee,transparent 78%),url(tanaw'+scene.slice(0,-1)+'.webp);background-size:cover,'+(key==='z'?'cover':'204% 204%')+';background-position:center,'+pos+'">'+(home?'':'<div><small>'+esc(x.a)+' · '+esc(x.t.split('.')[0])+'</small>'+esc(x.t.replace(/^[^.]+\. /,''))+'</div>')+'</div>'
 }
 function libraryHome(){
-app.innerHTML='<a class="filipinoFeature" href="#filipino" aria-label="Filipino · Tingnan ang Apat na Obra Maestra"><div class="filipinoMain"><img src="filipino-cover.webp" alt=""><h1>Filipino</h1></div><div class="obrasGrid">'+['adarna','florante','noli','fili'].map((file,i)=>'<img alt="'+['Ibong Adarna','Florante at Laura','Noli Me Tangere','El Filibusterismo'][i]+'" src="'+file+'.webp">').join('')+'</div></a>'+grades()
+app.innerHTML='<a class="filipinoFeature" href="#filipino" aria-label="Filipino · Tingnan ang Apat na Obra Maestra"><div class="filipinoMain"><img src="filipino-pagbasa.webp" alt="Dalawang mag-aaral na nagbabasa ng aklat sa tabi ng Ibong Adarna"><h1>Filipino</h1></div><div class="obrasGrid">'+['adarna','florante','noli','fili'].map((file,i)=>'<img alt="'+['Ibong Adarna','Florante at Laura','Noli Me Tangere','El Filibusterismo'][i]+'" src="'+file+'.webp">').join('')+'</div></a>'+grades()
 }
 function filipinoHome(){
  const books=[...new Set(sections(1).map(x=>x.a))];
