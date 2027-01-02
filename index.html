@@ -235,6 +235,7 @@ function learning(m){
 }
 function reading(x){
  const a=(gradeSevenLAS[x.id]||akda[x.id]);if(gradeSevenLAS[x.id])return '<div class="reading las">'+a.las+'</div>';
+ if(!a.las&&/^(EF-|NMT-(1[4-9]|2[0-6])$)/.test(x.id))return '<div class="reading las"><p class="pending">Paparating ang video, aralin at pagsasanay.</p><p><a class="btn" target="_blank" rel="noopener" href="'+x.id+'.pdf">Buksan ang LAS (PDF) ↗</a></p></div>';
  if(!a.las)return '<p class="pending">Paparating ang video, aralin at pagsasanay.</p>';
  return '<div class="reading las">'+a.las+'<p><a class="btn" target="_blank" rel="noopener" href="'+x.id+'.pdf">Buksan ang LAS (PDF) ↗</a></p></div>';
 }
