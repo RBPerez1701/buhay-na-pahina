@@ -177,7 +177,16 @@ body.ld header nav a[href="#help"]{padding:0 11px}
 </style><style>
 .obraLAS{scroll-margin-top:90px}.obraLAS .sheetName{font-size:1.02em;font-weight:750;color:#075956;border-top:1px solid #c7d8d0;padding:1em 0 .65em}.obraLAS .paperCopy{margin:0 0 1em}.obraLAS .paperCopy summary{cursor:pointer;background:#e8f3eb;color:#075956;padding:12px 16px;border-radius:12px;font-size:1em;font-weight:bold}.obraLAS .paperPages img{display:block;width:100%;max-width:100%;height:auto;border:1px solid #c7d8d0;margin:10px 0}.watch .lead .jumpLAS{font-size:1rem;margin:10px 0;cursor:pointer}.obraLAS .answersBody img{min-width:620px}.obraLAS .answersBody{overflow-x:auto}.obraLAS .scrollLAS{overflow-x:auto}.obraLAS .paperPages{overflow-x:auto}@media(max-width:650px){.obraLAS .paperPages img{width:690px;max-width:none}}
 </style><style>
-.las [data-practice] .practiceItem{border:1px solid #c9dbd3;border-radius:12px;min-width:0;margin:1.4em 0;padding:12px}.las [data-practice] .practiceItem legend{font-weight:bold;max-width:100%}.las [data-practice] fieldset label{cursor:pointer;display:flex;align-items:baseline;gap:.65em;line-height:1.45;padding:10px;border-radius:9px;min-height:44px}.las [data-practice] fieldset input{width:18px;height:18px;flex:none;margin:0;accent-color:#075956}.las [data-practice] fieldset label:hover{background:#f0f5ee}.las [data-practice] fieldset label.correctChoice{background:#ddf2e2;color:#125531;font-weight:bold}.choiceResult:not(:empty),.las .sampleText{margin:10px 0 0;padding:12px 15px;border-radius:9px;font-weight:bold;background:#e6f3eb;color:#114b37}.choiceResult.wrong{background:#fff0d7;color:#763d0b}.reflectionBox textarea{width:100%;font:inherit;resize:vertical;padding:12px;border:1px solid #73938c;border-radius:10px;box-sizing:border-box}.las .sampleText{font-weight:400}.reflectionBox [hidden]{display:none!important}.reflectionBox{margin:14px 0}.las .reflectionBox button{white-space:normal}
+.las [data-practice] .practiceItem{border:1px solid #c9dbd3;border-radius:12px;min-width:0;margin:1.4em 0;padding:12px}.las [data-practice] .practiceItem legend{font-weight:bold;max-width:100%}.las [data-practice] fieldset label{cursor:pointer;display:flex;align-items:baseline;gap:.65em;line-height:1.45;padding:10px;border-radius:9px;min-height:44px}.las [data-practice] fieldset input{width:18px;height:18px;flex:none;margin:0;accent-color:#075956}.las [data-practice] fieldset label:hover{background:#f0f5ee}.las [data-practice] fieldset label.correctChoice{background:#ddf2e2;color:#125531;font-weight:bold}.choiceResult:not(:empty),.las .sampleText{margin:10px 0 0;padding:12px 15px;border-radius:9px;font-weight:bold;background:#e6f3eb;color:#114b37}.reflectionBox textarea{width:100%;font:inherit;resize:vertical;padding:12px;border:1px solid #73938c;border-radius:10px;box-sizing:border-box}.las .sampleText{font-weight:400}.reflectionBox [hidden]{display:none!important}.reflectionBox{margin:14px 0}.las .reflectionBox button{white-space:normal}
+</style><style>
+.las [data-practice] fieldset label{display:flex;align-items:center;justify-content:flex-start;gap:12px;min-height:46px;box-sizing:border-box;padding:10px;line-height:1.45;text-align:left;border-radius:9px}
+.las [data-practice] fieldset label input[type=radio]{margin:0;padding:0;min-height:0;min-width:0;flex:0 0 18px;height:18px;width:18px;align-self:center;position:static;transform:none;cursor:pointer}
+.las [data-practice] fieldset label .optionWords{display:block;flex:1;min-width:0;margin:0;padding:0;line-height:1.45;color:inherit}
+.las [data-practice] fieldset label.correctChoice{background:#d6f2df;color:#10592d;font-weight:700}
+.las [data-practice] fieldset label.incorrectChoice{background:#fce0e0;color:#942125;font-weight:700}
+.las [data-practice] fieldset label.correctChoice input{accent-color:#147238}
+.las [data-practice] fieldset label.incorrectChoice input{accent-color:#b92129}
+.las [data-practice] .choiceResult:not(:empty){background:#eef1ef;color:#163c38}
 </style></head>
 <body class="ld"><header><a href="#home" aria-label="Buhay na Pahina"><span class="sining" aria-hidden="true"><i><svg class="bannerTitle" viewBox="0 0 340 64"><text x="170" y="46" text-anchor="middle" textLength="324" lengthAdjust="spacingAndGlyphs" fill="#fff9e9" stroke="#04162a" stroke-width="5" stroke-linejoin="round" paint-order="stroke fill" style="font:bold 47px Georgia,serif;letter-spacing:normal">Buhay na Pahina</text></svg></i><i></i><i></i><i></i></span></a><nav><a href="#home">Simula</a><a href="#panitikan">Mga Episode</a><a href="#iba">Mga Asignatura</a><a href="#help">Gabay</a></nav></header>
 <main id="app" tabindex="-1"></main><footer><span>Application Project in Learning and Development<small style="display:block;font:400 11px/1.6 system-ui,sans-serif;margin-top:3px">© Renante B. Perez</small></span></footer>
@@ -253,12 +262,19 @@ function activatePractice(root,id,provided){
   const choices=[...group.querySelectorAll('input[type=radio]')];
   if(!choices.some(o=>o.value===correct))return;
   const result=create('div','choiceResult');result.setAttribute('role','status');group.append(result);
+  choices.forEach(o=>{
+   const label=o.closest('label'),words=label.textContent.trim();
+   const text=create('span','optionWords',words);
+   label.replaceChildren(o,text);
+  });
   choices.forEach(o=>o.addEventListener('change',()=>{
    const good=o.value===correct;
-   const value=truth?({T:en?'True':'Tama',F:'False',M:'Mali'})[correct]:correct;
-   result.textContent=(good?(en?'Correct! ':'Tama! '):(en?'Not quite. ':'Hindi pa tama. '))+(en?'Correct Answer: ':'Tamang Sagot: ')+value+'.';
-   result.className='choiceResult '+(good?'right':'wrong');
-   choices.forEach(v=>v.closest('label').classList.toggle('correctChoice',v.value===correct));
+   result.textContent=(en?'Correct Answer: ':'Tamang Sagot: ')+correct;
+   choices.forEach(v=>{
+    const label=v.closest('label');
+    label.classList.toggle('correctChoice',v===o&&good);
+    label.classList.toggle('incorrectChoice',v===o&&!good);
+   });
   }));
  };
  const build=(prompt,opts,correct,num,truth=false)=>{
@@ -287,7 +303,7 @@ function activatePractice(root,id,provided){
  }else if(root.querySelector('article.q')){
   root.querySelectorAll('article.q').forEach((n,i)=>build(n.querySelector('b'),[...n.querySelectorAll('p')],mc[i],i));
   const intro=[...root.querySelectorAll('h2')].find(n=>n.textContent.trim()==='Subukin')?.nextElementSibling;
-  if(intro?.tagName==='P')intro.textContent='Piliin ang pinakamahusay na sagot. Makikita agad ang tamang sagot. Buksan ang mga paliwanag pagkatapos ng limang tanong.';
+  if(intro?.tagName==='P')intro.textContent='Piliin ang pinakamahusay na sagot. Makikita agad ang tamang sagot.';
   const a=root.querySelector('article:not(.q)'),ps=a?.querySelectorAll('p');
   if(ps?.length===2&&a.querySelectorAll('b')[1]?.textContent==='Paliwanag'){
    reflect(ps[0],ps[1].textContent);ps[1].remove();a.querySelectorAll('b')[1].remove()
@@ -308,7 +324,7 @@ function activatePractice(root,id,provided){
   if(!/^(Panuto|Directions)\s*:/.test(p.textContent))continue;
   const prev=p.previousElementSibling?.textContent||'';
   if(/^(Activity|Gawain) A/.test(prev))p.textContent=en?'Choose the best answer to see immediate feedback.':'Piliin ang pinakamahusay na sagot sa bawat tanong. Makikita agad ang tamang sagot.';
-  if(/^(Activity|Gawain) B/.test(prev))p.textContent=en?'Select True or False for each statement.':'Piliin ang Tama o Mali para sa bawat pahayag.';
+  if(/^(Activity|Gawain) B/.test(prev))p.textContent=en?'Select True (T) or False (F) for each statement.':'Piliin ang Tama (T) o Mali (M) para sa bawat pahayag.';
   if(/^(Activity|Gawain) C/.test(prev))p.textContent=p.textContent.replace(' sa hiwalay na papel','').replace(' on a separate sheet of paper','');
  }
 }
@@ -436,6 +452,13 @@ function episode(x){
  document.querySelector('.watch>aside')?.remove();
  const g7=app.querySelector('.read7');
  if(g7){g7.dataset.lesson=x.id;answerButtons(g7);activatePractice(g7,x.id,gradeSevenLAS[x.id]?.answers)}
+ if(app.querySelector('[data-practice]')){
+  app.querySelectorAll('.las .answerSwitch[aria-controls]').forEach(b=>{
+   const box=document.getElementById(b.getAttribute('aria-controls'));
+   if(box)box.remove();
+   b.remove();
+  });
+ }
  const infoBox=document.querySelector('.watch>.notice');
  if(!source&&infoBox&&!(gradeSevenLAS[x.id]||akda[x.id])?.las)infoBox.remove();
  
